@@ -1,0 +1,1 @@
+I gained basic knowledge of how data and AI services are used in cloud platforms.

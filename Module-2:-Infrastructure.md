@@ -1,0 +1,1 @@
+This module helped me build a strong foundation in cloud computing and understand how cloud services work in real environments.
